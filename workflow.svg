@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<rect width="1000" height="360" fill="#ffffff"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#0b2a4a">JobPilot workflow</text>
+<text x="40" y="85" font-family="Arial" font-size="16" fill="#555555">Human-in-the-loop job alert triage. No auto-apply. No guessed emails.</text>
+<g font-family="Arial" font-size="17" fill="#0b2a4a" text-anchor="middle">
+<rect x="40" y="130" width="180" height="90" rx="12" fill="#eaf1f8" stroke="#0b2a4a"/>
+<text x="130" y="168" font-weight="bold">Job alerts</text><text x="130" y="195" font-size="14">ingest + dedupe</text>
+<rect x="280" y="130" width="180" height="90" rx="12" fill="#eaf1f8" stroke="#0b2a4a"/>
+<text x="370" y="168" font-weight="bold">Rule filters</text><text x="370" y="195" font-size="14">role + location</text>
+<rect x="520" y="105" width="200" height="80" rx="12" fill="#e6f4ea" stroke="#1e7d32"/>
+<text x="620" y="140" font-weight="bold">Ready / Verified</text><text x="620" y="165" font-size="14">review and apply</text>
+<rect x="520" y="205" width="200" height="80" rx="12" fill="#fff4e0" stroke="#b26a00"/>
+<text x="620" y="240" font-weight="bold">Needs Review</text><text x="620" y="265" font-size="14">borderline alerts</text>
+<rect x="780" y="130" width="180" height="90" rx="12" fill="#eaf1f8" stroke="#0b2a4a"/>
+<text x="870" y="168" font-weight="bold">Human decision</text><text x="870" y="195" font-size="14">approve every step</text>
+</g>
+<g stroke="#0b2a4a" stroke-width="3" fill="none">
+<path d="M220 175 L275 175"/><path d="M460 160 L515 145"/><path d="M460 195 L515 240"/>
+<path d="M720 145 L775 165"/><path d="M720 245 L775 190"/>
+</g>
+<text x="40" y="330" font-family="Arial" font-size="14" fill="#666666">Tools: Docker, n8n, FastAPI, React, REST APIs, pytest  •  Source code private</text>
+</svg>
